@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.0.0](https://github.com/ionic-team/pwa-elements/compare/v3.4.0...v4.0.0) (2026-12-29)
+
+### ⚠ BREAKING CHANGES
+
+**chore!: require Node.js 22 or later ([#139](https://github.com/ionic-team/pwa-elements/issues/139))**
+
+`@ionic/pwa-elements` now declares `engines.node` `>=22.0.0`, and no longer declares an `npm` range.
+
+### Chores
+
+**chore: upgrade np to 12 for releases on npm 12 ([#140](https://github.com/ionic-team/pwa-elements/issues/140))**
+
 ## [3.4.0](https://github.com/ionic-team/pwa-elements/compare/v3.3.0...v3.4.0) (2026-02-19)
 
 ### Features
